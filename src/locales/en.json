@@ -1,0 +1,223 @@
+{
+    "translation": {
+        "nav": {
+            "home": "Home",
+            "services": "Services",
+            "about": "About",
+            "blog": "Blog",
+            "contact": "Contact",
+            "language": "Language"
+        },
+        "hero": {
+            "badge": "Architect of Healthy Living",
+            "title_line1": "Balance Your",
+            "title_highlight1": "Life",
+            "title_line2": "Renew with",
+            "title_highlight2": "Health",
+            "description": "A healthier, more energetic, and happier you with scientific approaches and personalized nutrition programs.",
+            "cta_primary": "Get Started",
+            "cta_secondary": "Intro Video"
+        },
+        "faq": {
+            "badge": "FAQ",
+            "title": "Frequently Asked Questions",
+            "description": "You can find answers to your questions about the process here.",
+            "items": {
+                "online": {
+                    "question": "How does the online diet process work?",
+                    "answer": "Our online diet process begins with a detailed anamnesis form and blood test analysis. Then, we manage your process with weekly video calls and instant messaging support. Your lists are updated weekly and your motivation is kept high."
+                },
+                "bloodwork": {
+                    "question": "Is a blood test mandatory?",
+                    "answer": "Yes, we need to see your blood tests from the last 6 months in order to prepare the most accurate program without putting your health at risk. If you do not have a current test, a list of necessary parameters will be sent to you."
+                },
+                "foods": {
+                    "question": "Will there be foods I don't like on the lists?",
+                    "answer": "No, our diet programs are based entirely on the principle of 'sustainable nutrition'. No food that you do not like or cannot consume is included in your list. Alternatives suitable for your taste are produced."
+                },
+                "payment": {
+                    "question": "What are the payment options?",
+                    "answer": "You can make your payments via Money Order/EFT or in installments via our secure payment infrastructure with a credit card."
+                }
+            }
+        },
+        "floating": {
+            "whatsapp": "WhatsApp Support",
+            "scroll_top": "Scroll to Top"
+        },
+        "services": {
+            "badge": "Our Services",
+            "title": "Tailored Health Solutions",
+            "description": "We ensure you reach your goals with scientific and modern approaches tailored to your needs.",
+            "items": {
+                "personal": {
+                    "title": "Personalized Nutrition",
+                    "desc": "Sustainable nutrition plan suitable for your metabolism, lifestyle, and goals.",
+                    "details": "Every individual's metabolism is as unique as a fingerprint. We prepare the most suitable program for you by analyzing your blood tests, lifestyle, working hours, and eating habits in detail. Our goal is not just weight change, but to help you gain sustainable healthy eating habits for life."
+                },
+                "weight": {
+                    "title": "Weight Control",
+                    "desc": "Professional tracking and motivation support in healthy weight gain or loss processes.",
+                    "details": "Reaching your ideal weight can be a challenging process, but you are not alone. We offer programs that target fat burning without muscle loss or ensure healthy weight gain using scientific methods. We keep your motivation high with weekly follow-ups."
+                },
+                "sports": {
+                    "title": "Sports Nutrition",
+                    "desc": "Nutrition strategies compatible with your training program to increase your performance.",
+                    "details": "Pre-, intra-, and post-workout nutrition strategies are critical for amateur or professional athletes. We plan nutrition specifically for your branch to accelerate muscle repair, fill energy stores, and maximize performance."
+                },
+                "corporate": {
+                    "title": "Corporate Consultancy",
+                    "desc": "Healthy living seminars and menu planning services for company employees.",
+                    "details": "Employee health directly affects work efficiency. With corporate nutrition consultancy, we protect your team's energy and health through company cafeteria menu planning, healthy living seminars for employees, and individual consultations."
+                },
+                "online": {
+                    "title": "Online Diet",
+                    "desc": "We manage your diet process with video calls wherever you are in the world.",
+                    "details": "We eliminate distances with the Online Diet system we developed for those who cannot physically come to our clinic. We ensure you reach your goals without losing discipline through video calls, instant messaging support, and digital tracking tools."
+                },
+                "detox": {
+                    "title": "Detox Programs",
+                    "desc": "Short-term special programs that purify your body, remove edema, and give energy.",
+                    "details": "These are short-term detox programs prepared for seasonal edema problems, post-holiday purification needs, or to surprise the metabolism at the beginning of a diet. Renew your body with special recipes high in antioxidants, purifying, and energizing."
+                }
+            }
+        },
+        "about": {
+            "badge": "About Me",
+            "title_line1": "Reach Your Goal with",
+            "title_highlight": "Professional Support",
+            "description": "Hello, I am <strong>Caner Dedeoğlu</strong>. As a Nutrition and Dietetics specialist, I believe that health is not just about losing weight, but improving the quality of life. In the light of science, I help you build a sustainable lifestyle with programs I prepare specifically for you.",
+            "stats": {
+                "years": "Years Experience"
+            },
+            "list": [
+                "Personalized Nutrition Programs",
+                "Sustainable Lifestyle Education",
+                "Motivation and Process Tracking",
+                "Scientific and Current Approach"
+            ],
+            "cta": "Make an Appointment"
+        },
+        "blog": {
+            "badge": "Health Blog",
+            "title": "Feed with Knowledge",
+            "description": "Healthy living tips, delicious recipes, and current information from the world of nutrition.",
+            "items": {
+                "smoothie": {
+                    "title": "Immune Boosting Smoothie Recipes",
+                    "desc": "3 practical smoothie recipes full of vitamins to protect your body during seasonal transitions.",
+                    "content": "Take advantage of nature's miracles to strengthen your immunity, which drops during seasonal transitions.\n\n**1. Green Giant:** Blend spinach, green apple, ginger, and lemon juice. It is a storehouse of Vitamin C.\n**2. Purple Energy:** Blueberries, banana, chia seeds, and almond milk. Rich in antioxidants.\n**3. Orange Shield:** Carrot, orange, turmeric, and black pepper. Protective against infections.\n\nYou can protect your energy all day long by consuming these recipes at breakfast or as a snack."
+                },
+                "sustainable": {
+                    "title": "Sustainable Diet: Nutrition Without Prohibitions",
+                    "desc": "Tips for making diet a lifestyle, not a restriction.",
+                    "content": "The list of prohibitions that comes to mind when it comes to dieting is actually the biggest obstacle to the sustainability of the process. Sustainable nutrition aims to include every food group in a balanced way.\n\nWhat matters is learning portion control and balancing. If you ate a dessert you love at one meal, you can balance it by eating vegetable-heavy at the next meal. When you adopt the concept of 'balance' instead of prohibitions into your life, you will feel healthier both physically and psychologically."
+                },
+                "workout": {
+                    "title": "Pre and Post Workout Nutrition",
+                    "desc": "What should you eat to increase your training performance and accelerate muscle repair?",
+                    "content": "Nutrition constitutes 70% of performance for those who do sports.\n\n**Pre-Workout:** Consume complex carbohydrates (oats, whole wheat bread) 1-2 hours before training. This will provide you with the necessary energy.\n**Post-Workout:** Protein and simple carbohydrate intake within the first 30-45 minutes is critical for muscle repair. Banana milk or a protein smoothie is a great option.\n\nRemember, a dehydrated body cannot perform. Do not neglect to drink water throughout the training."
+                }
+            },
+            "read_more": "Read More",
+            "min_read": "min",
+            "like_post": "Did you like this post?",
+            "share": "Share",
+            "categories": {
+                "recipes": "Recipes",
+                "lifestyle": "Lifestyle",
+                "sports_nutrition": "Sports Nutrition"
+            }
+        },
+        "bmi": {
+            "title": "Body Mass Index",
+            "calculator_title": "BMI Calculator",
+            "description": "The BMI calculator calculates the calories your body needs to burn per day. The activity factor, briefly BMR, is the number of calories your body burns daily depending on the activity factor you choose.",
+            "table": {
+                "header_bmi": "BMI",
+                "header_status": "Weight Status",
+                "underweight": "Below 18.5",
+                "status_underweight": "Underweight",
+                "healthy": "18.5 - 24.9",
+                "status_healthy": "Healthy",
+                "overweight": "25.0 - 29.9",
+                "status_overweight": "Overweight",
+                "obese": "30.0 - Above",
+                "status_obese": "Obese"
+            },
+            "form": {
+                "height": "Height / cm",
+                "weight": "Weight / kg",
+                "age": "Age",
+                "gender": "Gender",
+                "gender_male": "Male",
+                "gender_female": "Female",
+                "activity": "Choose an activity factor:",
+                "activity_sedentary": "Sedentary (Little or no exercise)",
+                "activity_light": "Lightly Active (Exercise 1-3 days/week)",
+                "activity_moderate": "Moderately Active (Exercise 3-5 days/week)",
+                "activity_active": "Very Active (Exercise 6-7 days/week)",
+                "calculate": "Calculate",
+                "result": "Your Result:"
+            },
+            "note": "* BMR Basal Metabolic Rate / BMI Body Mass Index"
+        },
+        "contact_section": {
+            "badge": "Contact",
+            "title": "Get in Touch",
+            "description": "You can contact us for your questions or make an appointment immediately.",
+            "info_title": "Contact Information",
+            "form_title": "Send a Message",
+            "inputs": {
+                "name": "Full Name",
+                "email": "Email Address",
+                "phone": "Phone Number",
+                "subject": "Subject",
+                "message": "Your Message",
+                "send": "Send"
+            }
+        },
+        "appointment_modal": {
+            "title": "Make an Appointment",
+            "subtitle": "Take the first step on your healthy living journey.",
+            "steps": {
+                "personal": "Personal Info",
+                "service": "Service Selection",
+                "datetime": "Date & Time"
+            },
+            "form": {
+                "name": "Full Name",
+                "phone": "Phone Number",
+                "service_label": "Service Type",
+                "select_service": "Select a service...",
+                "date": "Preferred Date",
+                "time": "Preferred Time",
+                "notes": "Additional Notes (Optional)",
+                "submit": "Create Appointment Request"
+            },
+            "success": {
+                "title": "Request Received!",
+                "desc": "Your appointment request has been successfully received. We will contact you as soon as possible."
+            }
+        },
+        "footer": {
+            "brand_desc": "I am here to guide you on your healthy living journey. Scientific approach, sustainable nutrition.",
+            "quick_links": "Quick Links",
+            "contact": "Contact",
+            "social": "Social Media",
+            "copyright": "All rights reserved.",
+            "address": "Bagdat Avenue No: 123, Kadikoy / Istanbul",
+            "phone": "+90 555 123 45 67",
+            "email": "info@canerdedeoglu.com",
+            "newsletter_title": "Newsletter",
+            "newsletter_desc": "Subscribe to our newsletter for current health tips.",
+            "newsletter_placeholder": "Your email address"
+        },
+        "legal": {
+            "privacy_title": "Privacy Policy",
+            "terms_title": "Terms of Use",
+            "privacy_content": "## 1. Data Collection and Usage\nWhen you visit our website, some anonymous data may be collected via cookies to enhance your experience. Personal information such as name, phone, and email you share via contact forms is used only to respond to you and manage appointment processes.\n\n## 2. Information on Data Protection\nYour personal data is protected in accordance with the relevant Data Protection Laws. Your data is not shared with third parties.\n\n## 3. Security\nThe security of your information is important to us. Industry-standard security measures are applied to ensure data security.",
+            "terms_content": "## 1. Service Usage\nThe information on this website (articles, calculation tools, etc.) is for general information purposes only. It replaces medical advice, diagnosis, or treatment. Please consult a physician or dietitian face-to-face for your health problems.\n\n## 2. Copyright\nAll texts, images, and designs on the site belong to Dyt. Caner Dedeoğlu. Unauthorized copying or commercial use is prohibited.\n\n## 3. Disclaimer\nThe user is responsible for the consequences arising from the application of the information on the site. The BMI calculator tool offers only estimated values."
+        }
+    }
+}

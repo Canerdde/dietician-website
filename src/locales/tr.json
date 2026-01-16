@@ -1,0 +1,231 @@
+{
+    "translation": {
+        "nav": {
+            "home": "Ana Sayfa",
+            "services": "Hizmetler",
+            "about": "Hakkımda",
+            "blog": "Blog",
+            "contact": "İletişim",
+            "language": "Dil"
+        },
+        "hero": {
+            "badge": "Sağlıklı Yaşamın Mimarı",
+            "title_line1": "Hayatınızı",
+            "title_highlight1": "Dengeleyin",
+            "title_line2": "Sağlıkla",
+            "title_highlight2": "Yenilenin",
+            "description": "Bilimsel yaklaşımlar ve kişiye özel beslenme programları ile daha sağlıklı, daha enerjik ve daha mutlu bir siz.",
+            "cta_primary": "Hemen Başla",
+            "cta_secondary": "Tanıtım Videosu"
+        },
+        "faq": {
+            "badge": "Merak Edilenler",
+            "title": "Sıkça Sorulan Sorular",
+            "description": "Süreç hakkında aklınıza takılan soruların cevaplarını burada bulabilirsiniz.",
+            "items": {
+                "online": {
+                    "question": "Online diyet süreci nasıl işliyor?",
+                    "answer": "Online diyet sürecimiz, detaylı anamnez formu ve kan tahlili analizi ile başlar. Ardından haftalık görüntülü görüşmeler ve anlık mesajlaşma desteği ile sürecinizi yönetiriz. Listeleriniz her hafta güncellenir ve motivasyonunuz sürekli yüksek tutulur."
+                },
+                "bloodwork": {
+                    "question": "Kan tahlili yaptırmam şart mı?",
+                    "answer": "Evet, sağlığınızı riske atmadan en doğru programı hazırlayabilmemiz için son 6 aya ait kan tahlillerinizi görmemiz gerekmektedir. Eğer güncel tahliliniz yoksa, gerekli parametreleri içeren bir liste tarafınıza iletilecektir."
+                },
+                "foods": {
+                    "question": "Listelerde sevmediğim yiyecekler olacak mı?",
+                    "answer": "Hayır, diyet programlarımız tamamen 'sürdürülebilir beslenme' ilkesine dayanır. Sevmediğiniz veya tüketemediğiniz hiçbir besin listenizde yer almaz. Sizin damak tadınıza uygun alternatifler üretilir."
+                },
+                "payment": {
+                    "question": "Ödeme seçenekleri nelerdir?",
+                    "answer": "Ödemelerinizi Havale/EFT yoluyla veya kredi kartı ile güvenli ödeme altyapımız üzerinden taksitli olarak gerçekleştirebilirsiniz."
+                }
+            }
+        },
+        "floating": {
+            "whatsapp": "WhatsApp Destek",
+            "scroll_top": "Yukarı Çık"
+        },
+        "services": {
+            "badge": "Hizmetlerimiz",
+            "title": "Size Özel Sağlık Çözümleri",
+            "description": "İhtiyaçlarınıza yönelik bilimsel ve modern yaklaşımlarla hedeflerinize ulaşmanızı sağlıyoruz.",
+            "items": {
+                "personal": {
+                    "title": "Kişiye Özel Beslenme",
+                    "desc": "Metabolizmanıza, yaşam tarzınıza ve hedeflerinize uygun, sürdürülebilir beslenme planı.",
+                    "details": "Her bireyin metabolizması parmak izi kadar benzersizdir. Kan tahlilleriniz, yaşam tarzınız, çalışma saatleriniz ve beslenme alışkanlıklarınız detaylıca analiz edilerek size en uygun program hazırlanır. Amacımız sadece kilo değişimi değil, ömür boyu sürdürülebilir sağlıklı beslenme alışkanlığı kazandırmaktır."
+                },
+                "weight": {
+                    "title": "Kilo Kontrolü",
+                    "desc": "Sağlıklı kilo alma veya verme süreçlerinde profesyonel takip ve motivasyon desteği.",
+                    "details": "İdeal kilonuza ulaşmak zorlu bir süreç olabilir, ancak yalnız değilsiniz. Bilimsel yöntemlerle, kas kaybı yaşamadan yağ yakımını hedefleyen veya sağlıklı şekilde kilo almanızı sağlayan programlar sunuyoruz. Haftalık takiplerle motivasyonunuzu her zaman yüksek tutuyoruz."
+                },
+                "sports": {
+                    "title": "Sporcu Beslenmesi",
+                    "desc": "Performansınızı artırmaya yönelik, antrenman programınızla uyumlu beslenme stratejileri.",
+                    "details": "Amatör veya profesyonel sporcular için antrenman öncesi, sırası ve sonrası beslenme stratejileri kritik öneme sahiptir. Kas onarımını hızlandırmak, enerji depolarını doldurmak ve performansı maksimize etmek için branşınıza özel beslenme planlaması yapıyoruz."
+                },
+                "corporate": {
+                    "title": "Kurumsal Danışmanlık",
+                    "desc": "Şirket çalışanlarına yönelik sağlıklı yaşam seminerleri ve menü planlama hizmetleri.",
+                    "details": "Çalışan sağlığı, iş verimliliğini doğrudan etkiler. Kurumsal beslenme danışmanlığı ile şirket yemekhanesi menülerinin planlanması, çalışanlara yönelik sağlıklı yaşam seminerleri ve bireysel görüşmelerle ekibinizin enerjisini ve sağlığını koruyoruz."
+                },
+                "online": {
+                    "title": "Online Diyet",
+                    "desc": "Dünyanın neresinde olursanız olun, görüntülü görüşmelerle diyet sürecinizi yönetiyoruz.",
+                    "details": "Fiziksel olarak kliniğimize gelemeyenler için geliştirdiğimiz Online Diyet sistemi ile mesafeleri ortadan kaldırıyoruz. Görüntülü görüşmeler, anlık mesajlaşma desteği ve dijital takip araçları ile disiplinden kopmadan hedeflerinize ulaşmanızı sağlıyoruz."
+                },
+                "detox": {
+                    "title": "Detoks Programları",
+                    "desc": "Vücudunuzu arındıran, ödem attıran ve enerji veren kısa süreli özel programlar.",
+                    "details": "Dönemsel ödem sorunları, tatil sonrası arınma ihtiyacı veya diyete başlangıçta metabolizmayı şaşırtmak için hazırlanan kısa süreli detoks programlarıdır. Antioksidan içeriği yüksek, arındırıcı ve enerji verici özel tariflerle vücudunuzu yenileyin."
+                }
+            },
+            "view_details": "Detayları İncele",
+            "benefits": {
+                "title": "Bu Hizmet Size Ne Kazandırır?",
+                "item1": "Kişiye özel analiz ve planlama",
+                "item2": "Profesyonel süreç takibi",
+                "item3": "Sürdürülebilir alışkanlıklar"
+            },
+            "book_appointment": "Randevu Al"
+        },
+        "about": {
+            "badge": "Hakkımda",
+            "title_line1": "Profesyonel Destekle",
+            "title_highlight": "Hedefinize Ulaşın",
+            "description": "Merhaba, ben <strong>Caner Dedeoğlu</strong>. Beslenme ve Diyetetik uzmanı olarak, sağlığın sadece kilo vermek değil, yaşam kalitesini artırmak olduğuna inanıyorum. Bilimin ışığında, size özel hazırladığım programlarla sürdürülebilir bir yaşam tarzı inşa etmenize yardımcı oluyorum.",
+            "stats": {
+                "years": "Yıllık Tecrübe"
+            },
+            "list": [
+                "Kişiye Özel Beslenme Programları",
+                "Sürdürülebilir Yaşam Tarzı Eğitimi",
+                "Motivasyon ve Süreç Takibi",
+                "Bilimsel ve Güncel Yaklaşım"
+            ],
+            "cta": "Randevu Oluştur"
+        },
+        "blog": {
+            "badge": "Sağlık Bloğu",
+            "title": "Bilgiyle Beslenin",
+            "description": "Sağlıklı yaşam ipuçları, lezzetli tarifler ve beslenme dünyasından güncel bilgiler.",
+            "items": {
+                "smoothie": {
+                    "title": "Bağışıklık Güçlendirici Smoothie Tarifleri",
+                    "desc": "Mevsim geçişlerinde vücudunuzu koruyacak vitamin deposu 3 pratik smoothie tarifi.",
+                    "content": "Mevsim geçişlerinde düşen bağışıklığınızı güçlendirmek için doğanın mucizelerinden faydalanın.\n\n**1. Yeşil Dev:** Ispanak, yeşil elma, zencefil ve limon suyunu blenderdan geçirin. C vitamini deposudur.\n**2. Mor Enerji:** Yaban mersini, muz, chia tohumu ve badem sütü. Antioksidan açısından zengindir.\n**3. Turuncu Kalkan:** Havuç, portakal, zerdeçal ve karabiber. Enfeksiyonlara karşı koruyucudur.\n\nBu tarifleri sabah kahvaltısında veya ara öğünlerde tüketerek enerjinizi gün boyu koruyabilirsiniz."
+                },
+                "sustainable": {
+                    "title": "Sürdürülebilir Diyet: Yasaksız Beslenme",
+                    "desc": "Diyeti bir kısıtlama değil, yaşam tarzı haline getirmenin püf noktaları.",
+                    "content": "Diyet yapmak dendiğinde akla gelen yasaklar listesi, aslında sürecin sürdürülebilirliğine en büyük engeldir. Sürdürülebilir beslenme, her besin grubuna dengeli bir şekilde yer vermeyi hedefler.\n\nÖnemli olan porsiyon kontrolü ve dengelemeyi öğrenmektir. Bir öğünde sevdiğiniz bir tatlıyı yediyseniz, diğer öğünde sebze ağırlıklı beslenerek dengeyi kurabilirsiniz. Yasaklar yerine 'denge' kavramını hayatınıza aldığınızda, hem fiziksel hem de psikolojik olarak daha sağlıklı hissedeceksiniz."
+                },
+                "workout": {
+                    "title": "Spor Öncesi ve Sonrası Beslenme",
+                    "desc": "Antrenman performansınızı artırmak ve kas onarımını hızlandırmak için ne yemelisiniz?",
+                    "content": "Spor yapanlar için beslenme, performansın %70'ini oluşturur.\n\n**Spor Öncesi:** Antrenmandan 1-2 saat önce kompleks karbonhidratlar (yulaf, tam tahıllı ekmek) tüketin. Bu size gerekli enerjiyi sağlayacaktır.\n**Spor Sonrası:** Kas onarımı için ilk 30-45 dakika içinde protein ve basit karbonhidrat alımı kritiktir. Muzlu süt veya proteinli bir smoothie harika bir seçenektir.\n\nUnutmayın, susuz kalmış bir vücut performans gösteremez. Antrenman boyunca su içmeyi ihmal etmeyin."
+                }
+            },
+            "read_more": "Devamını Oku",
+            "min_read": "dk",
+            "like_post": "Bu yazıyı beğendiniz mi?",
+            "share": "Paylaş",
+            "categories": {
+                "recipes": "Tarifler",
+                "lifestyle": "Yaşam Tarzı",
+                "sports_nutrition": "Spor Beslenmesi"
+            }
+        },
+        "bmi": {
+            "title": "Vücut Kitle İndeksi",
+            "calculator_title": "VKİ Hesaplama",
+            "description": "VKİ hesaplayıcı vücudunuzun günde yanması gereken kaloriyi hesaplar. Etkinlik faktörü kısaca BMH, seçtiğiniz etkinlik faktörüne bağlı olarak vücudunuzun günlük olarak yaktığı kalorilerin sayısıdır.",
+            "table": {
+                "header_bmi": "VKİ",
+                "header_status": "Ağırlık Durumu",
+                "underweight": "18.5 - Altında",
+                "status_underweight": "Zayıf",
+                "healthy": "18.5 - 24.9",
+                "status_healthy": "Sağlıklı",
+                "overweight": "25.0 - 29.9",
+                "status_overweight": "Kilolu",
+                "obese": "30.0 - Üzerinde",
+                "status_obese": "Obezite"
+            },
+            "form": {
+                "height": "Boy / cm",
+                "weight": "Kilo / kg",
+                "age": "Yaş",
+                "gender": "Cinsiyet",
+                "gender_male": "Erkek",
+                "gender_female": "Kadın",
+                "activity": "Bir etkinlik faktörü seçin:",
+                "activity_sedentary": "Hareketsiz (Az veya hiç egzersiz)",
+                "activity_light": "Az Hareketli (Haftada 1-3 gün egzersiz)",
+                "activity_moderate": "Orta Hareketli (Haftada 3-5 gün egzersiz)",
+                "activity_active": "Çok Hareketli (Haftada 6-7 gün egzersiz)",
+                "calculate": "Hesapla",
+                "result": "Sonucunuz:"
+            },
+            "note": "* BMH Bazal Metabolizma Hızı / VKİ Vücut Kitle İndeksi"
+        },
+        "contact_section": {
+            "badge": "İletişim",
+            "title": "Bize Ulaşın",
+            "description": "Sorularınız için bizimle iletişime geçebilir veya hemen randevu oluşturabilirsiniz.",
+            "info_title": "İletişim Bilgileri",
+            "form_title": "Mesaj Gönderin",
+            "inputs": {
+                "name": "Adınız Soyadınız",
+                "email": "E-posta Adresiniz",
+                "phone": "Telefon Numaranız",
+                "subject": "Konu",
+                "message": "Mesajınız",
+                "send": "Gönder"
+            }
+        },
+        "appointment_modal": {
+            "title": "Randevu Oluştur",
+            "subtitle": "Sağlıklı yaşam yolculuğunuza ilk adımı atın.",
+            "steps": {
+                "personal": "Kişisel Bilgiler",
+                "service": "Hizmet Seçimi",
+                "datetime": "Tarih ve Saat"
+            },
+            "form": {
+                "name": "Adınız Soyadınız",
+                "phone": "Telefon Numaranız",
+                "service_label": "Hizmet Türü",
+                "select_service": "Bir hizmet seçiniz...",
+                "date": "Tercih Edilen Tarih",
+                "time": "Tercih Edilen Saat",
+                "notes": "Eklemek İstedikleriniz (Opsiyonel)",
+                "submit": "Randevu Talebi Oluştur"
+            },
+            "success": {
+                "title": "Talebiniz Alındı!",
+                "desc": "Randevu talebiniz başarıyla bize ulaştı. En kısa sürede sizinle iletişime geçeceğiz."
+            }
+        },
+        "footer": {
+            "brand_desc": "Sağlıklı yaşam yolculuğunuzda size rehberlik etmek için buradayım. Bilimsel yaklaşım, sürdürülebilir beslenme.",
+            "quick_links": "Hızlı Bağlantılar",
+            "contact": "İletişim",
+            "social": "Sosyal Medya",
+            "copyright": "Tüm hakları saklıdır.",
+            "address": "Bağdat Caddesi No: 123, Kadıköy / İstanbul",
+            "phone": "+90 555 123 45 67",
+            "email": "info@canerdedeoglu.com",
+            "newsletter_title": "Bülten",
+            "newsletter_desc": "Güncel sağlık ipuçları için bültenimize abone olun.",
+            "newsletter_placeholder": "E-posta adresiniz"
+        },
+        "legal": {
+            "privacy_title": "Gizlilik Politikası",
+            "terms_title": "Kullanım Koşulları",
+            "privacy_content": "## 1. Veri Toplama ve Kullanım\nWeb sitemizi ziyaret ettiğinizde, deneyiminizi geliştirmek adına çerezler aracılığıyla bazı anonim veriler toplanabilir. İletişim formları aracılığıyla paylaştığınız ad, telefon ve e-posta gibi kişisel bilgileriniz ise yalnızca size yanıt vermek ve randevu süreçlerini yönetmek amacıyla kullanılır.\n\n## 2. KVKK Bilgilendirmesi\nKişisel verileriniz, 6698 sayılı Kişisel Verilerin Korunması Kanunu'na (KVKK) uygun olarak korunmaktadır. Verileriniz üçüncü şahıslarla paylaşılmaz.\n\n## 3. Güvenlik\nBilgilerinizin güvenliği bizim için önemlidir. Veri güvenliğini sağlamak amacıyla endüstri standardı güvenlik önlemleri uygulanmaktadır.",
+            "terms_content": "## 1. Hizmet Kullanımı\nBu web sitesinde yer alan bilgiler (makaleler, hesaplama araçları vb.) yalnızca genel bilgilendirme amaçlıdır. Tıbbi tavsiye, teşhis veya tedavi yerine geçmez. Sağlık sorunlarınız için lütfen bir hekime veya diyetisyene yüz yüze danışınız.\n\n## 2. Telif Hakkı\nSitedeki tüm metinler, görseller ve tasarımlar Dyt. Caner Dedeoğlu'na aittir. İzinsiz kopyalanması veya ticari amaçla kullanılması yasaktır.\n\n## 3. Sorumluluk Reddi\nSitedeki bilgilerin uygulanmasından doğabilecek sonuçlardan kullanıcı sorumludur. VKİ hesaplama aracı sadece tahmini değerler sunar."
+        }
+    }
+}

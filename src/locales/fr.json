@@ -1,0 +1,231 @@
+{
+    "translation": {
+        "nav": {
+            "home": "Accueil",
+            "services": "Services",
+            "about": "À propos",
+            "blog": "Blog",
+            "contact": "Contact",
+            "language": "Langue"
+        },
+        "hero": {
+            "badge": "Architecte de la Vie Saine",
+            "title_line1": "Équilibrez Votre",
+            "title_highlight1": "Vie",
+            "title_line2": "Renouvelez avec",
+            "title_highlight2": "Santé",
+            "description": "Un vous plus sain, plus énergique et plus heureux avec des approches scientifiques et des programmes de nutrition personnalisés.",
+            "cta_primary": "Commencer",
+            "cta_secondary": "Vidéo d'Intro"
+        },
+        "faq": {
+            "badge": "FAQ",
+            "title": "Foire Aux Questions",
+            "description": "Vous pouvez trouver ici les réponses à vos questions sur le processus.",
+            "items": {
+                "online": {
+                    "question": "Comment fonctionne le régime en ligne ?",
+                    "answer": "Notre processus commence par un formulaire d'anamnèse détaillé et une analyse sanguine. Ensuite, nous gérons votre processus avec des appels vidéo hebdomadaires et un support par messagerie instantanée."
+                },
+                "bloodwork": {
+                    "question": "Une prise de sang est-elle obligatoire ?",
+                    "answer": "Oui, nous avons besoin de voir vos analyses sanguines des 6 derniers mois pour préparer le programme le plus précis sans mettre votre santé en danger."
+                },
+                "foods": {
+                    "question": "Y aura-t-il des aliments que je n'aime pas ?",
+                    "answer": "Non, nos programmes sont entièrement basés sur le principe de 'nutrition durable'. Aucun aliment que vous n'aimez pas n'est inclus."
+                },
+                "payment": {
+                    "question": "Quelles sont les options de paiement ?",
+                    "answer": "Vous pouvez payer par virement bancaire ou par carte de crédit via notre infrastructure sécurisée."
+                }
+            }
+        },
+        "floating": {
+            "whatsapp": "Support WhatsApp",
+            "scroll_top": "Haut de Page"
+        },
+        "services": {
+            "badge": "Nos Services",
+            "title": "Solutions de Santé Sur Mesure",
+            "description": "Nous vous assurons d'atteindre vos objectifs avec des approches scientifiques et modernes.",
+            "items": {
+                "personal": {
+                    "title": "Nutrition Personnalisée",
+                    "desc": "Plan nutritionnel durable adapté à votre métabolisme, votre mode de vie et vos objectifs.",
+                    "details": "Le métabolisme de chaque individu est unique. Nous préparons le programme le plus adapté pour vous en analysant vos tests sanguins et votre mode de vie."
+                },
+                "weight": {
+                    "title": "Contrôle du Poids",
+                    "desc": "Suivi professionnel et soutien motivationnel dans les processus de prise ou de perte de poids.",
+                    "details": "Atteindre votre poids idéal peut être difficile, mais vous n'êtes pas seul. Nous proposons des programmes ciblant la combustion des graisses sans perte musculaire."
+                },
+                "sports": {
+                    "title": "Nutrition Sportive",
+                    "desc": "Stratégies nutritionnelles compatibles avec votre programme d'entraînement.",
+                    "details": "Les stratégies nutritionnelles avant, pendant et après l'entraînement sont critiques. Nous planifions la nutrition spécifiquement pour votre discipline."
+                },
+                "corporate": {
+                    "title": "Conseil en Entreprise",
+                    "desc": "Séminaires sur la vie saine et services de planification de menus pour les employés.",
+                    "details": "La santé des employés affecte l'efficacité au travail. Nous protégeons l'énergie et la santé de votre équipe."
+                },
+                "online": {
+                    "title": "Régime en Ligne",
+                    "desc": "Nous gérons votre processus de régime avec des appels vidéo où que vous soyez.",
+                    "details": "Nous éliminons les distances avec le système de régime en ligne. Nous assurons que vous atteignez vos objectifs sans perdre la discipline."
+                },
+                "detox": {
+                    "title": "Programmes Détox",
+                    "desc": "Programmes spéciaux à court terme qui purifient votre corps et donnent de l'énergie.",
+                    "details": "Programmes courts préparés pour les problèmes d'œdème saisonniers ou le besoin de purification après les vacances."
+                }
+            },
+            "view_details": "Voir Détails",
+            "benefits": {
+                "title": "Que vous apporte ce service ?",
+                "item1": "Analyse et planification personnalisées",
+                "item2": "Suivi professionnel",
+                "item3": "Habitudes durables"
+            },
+            "book_appointment": "Prendre RDV"
+        },
+        "about": {
+            "badge": "À Propos",
+            "title_line1": "Atteignez Votre Objectif avec",
+            "title_highlight": "Soutien Professionnel",
+            "description": "Bonjour, je suis <strong>Caner Dedeoğlu</strong>. En tant que spécialiste de la nutrition, je crois que la santé ne consiste pas seulement à perdre du poids, mais à améliorer la qualité de vie.",
+            "stats": {
+                "years": "Années d'Expérience"
+            },
+            "list": [
+                "Programmes Personnalisés",
+                "Éducation au Mode de Vie Durable",
+                "Motivation et Suivi",
+                "Approche Scientifique"
+            ],
+            "cta": "Prendre Rendez-vous"
+        },
+        "blog": {
+            "badge": "Blog Santé",
+            "title": "Nourrissez-vous de Savoir",
+            "description": "Conseils de vie saine, recettes délicieuses et informations actuelles.",
+            "items": {
+                "smoothie": {
+                    "title": "Recettes de Smoothie Immunité",
+                    "desc": "3 recettes pratiques pleines de vitamines pour protéger votre corps.",
+                    "content": "Profitez des miracles de la nature pour renforcer votre immunité.\n\n**1. Géant Vert :** Épinards, pomme verte, gingembre, citron.\n**2. Énergie Violette :** Myrtilles, banane, chia.\n**3. Bouclier Orange :** Carotte, orange, curcuma."
+                },
+                "sustainable": {
+                    "title": "Régime Durable : Sans Interdits",
+                    "desc": "Conseils pour faire du régime un mode de vie, pas une restriction.",
+                    "content": "La liste des interdits est le plus grand obstacle. La nutrition durable vise à inclure chaque groupe alimentaire de manière équilibrée."
+                },
+                "workout": {
+                    "title": "Nutrition Avant et Après Sport",
+                    "desc": "Que manger pour augmenter votre performance ?",
+                    "content": "La nutrition constitue 70% de la performance.\n\n**Avant :** Glucides complexes 1-2h avant.\n**Après :** Protéines et glucides simples dans les 30-45 min."
+                }
+            },
+            "read_more": "Lire la suite",
+            "min_read": "min",
+            "like_post": "Avez-vous aimé cet article ?",
+            "share": "Partager",
+            "categories": {
+                "recipes": "Recettes",
+                "lifestyle": "Mode de Vie",
+                "sports_nutrition": "Nutrition Sportive"
+            }
+        },
+        "bmi": {
+            "title": "Indice de Masse Corporelle",
+            "calculator_title": "Calculateur IMC",
+            "description": "Le calculateur IMC calcule les calories que votre corps doit brûler par jour.",
+            "table": {
+                "header_bmi": "IMC",
+                "header_status": "Statut",
+                "underweight": "Moins de 18.5",
+                "status_underweight": "Maigre",
+                "healthy": "18.5 - 24.9",
+                "status_healthy": "Sain",
+                "overweight": "25.0 - 29.9",
+                "status_overweight": "Surpoids",
+                "obese": "30.0 - Au-dessus",
+                "status_obese": "Obèse"
+            },
+            "form": {
+                "height": "Taille / cm",
+                "weight": "Poids / kg",
+                "age": "Âge",
+                "gender": "Genre",
+                "gender_male": "Homme",
+                "gender_female": "Femme",
+                "activity": "Niveau d'activité :",
+                "activity_sedentary": "Sédentaire",
+                "activity_light": "Légèrement Actif",
+                "activity_moderate": "Modérément Actif",
+                "activity_active": "Très Actif",
+                "calculate": "Calculer",
+                "result": "Votre Résultat :"
+            },
+            "note": "* MB Métabolisme de Base / IMC Indice de Masse Corporelle"
+        },
+        "contact_section": {
+            "badge": "Contact",
+            "title": "Contactez-nous",
+            "description": "Vous pouvez nous contacter pour vos questions ou prendre rendez-vous.",
+            "info_title": "Informations de Contact",
+            "form_title": "Envoyer un Message",
+            "inputs": {
+                "name": "Nom Complet",
+                "email": "E-mail",
+                "phone": "Téléphone",
+                "subject": "Sujet",
+                "message": "Message",
+                "send": "Envoyer"
+            }
+        },
+        "appointment_modal": {
+            "title": "Prendre Rendez-vous",
+            "subtitle": "Faites le premier pas vers une vie saine.",
+            "steps": {
+                "personal": "Infos Personnelles",
+                "service": "Choix du Service",
+                "datetime": "Date et Heure"
+            },
+            "form": {
+                "name": "Nom Complet",
+                "phone": "Téléphone",
+                "service_label": "Type de Service",
+                "select_service": "Sélectionnez...",
+                "date": "Date Préférée",
+                "time": "Heure Préférée",
+                "notes": "Notes Supplémentaires",
+                "submit": "Demander Rendez-vous"
+            },
+            "success": {
+                "title": "Demande Reçue !",
+                "desc": "Votre demande a été reçue avec succès."
+            }
+        },
+        "footer": {
+            "brand_desc": "Je suis ici pour vous guider. Approche scientifique, nutrition durable.",
+            "quick_links": "Liens Rapides",
+            "contact": "Contact",
+            "social": "Réseaux Sociaux",
+            "copyright": "Tous droits réservés.",
+            "address": "Avenue Bagdat No: 123, Istanbul",
+            "phone": "+90 555 123 45 67",
+            "email": "info@canerdedeoglu.com",
+            "newsletter_title": "Newsletter",
+            "newsletter_desc": "Abonnez-vous pour des conseils santé.",
+            "newsletter_placeholder": "Votre e-mail"
+        },
+        "legal": {
+            "privacy_title": "Politique de Confidentialité",
+            "terms_title": "Conditions d'Utilisation",
+            "privacy_content": "## 1. Collecte et Utilisation des Données\n...",
+            "terms_content": "## 1. Utilisation du Service\n..."
+        }
+    }
+}
